@@ -1,5 +1,5 @@
 > Tipos de partes
-> comprador
-> vendedor
-> credor_fiduciário
-> procurador
+comprador
+vendedor
+credor_fiduciário
+* procurador
