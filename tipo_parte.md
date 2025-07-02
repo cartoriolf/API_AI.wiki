@@ -1,4 +1,4 @@
-> Tipos de partes
+* * Tipos de partes
 * comprador
 * vendedor
 * credor_fiduciário
