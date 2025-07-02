@@ -6,4 +6,4 @@ vendedor: É a pessoa ou entidade que oferece um bem ou serviço em troca de pag
 
 credor_fiduciário: Trata-se de um credor que, em operações como financiamentos, detém uma garantia sobre um bem do devedor (como forma de segurança para o crédito concedido). Se as obrigações financeiras não forem cumpridas, o credor fiduciário pode exercer o direito sobre esse bem.
 
-procurador: É a pessoa que recebe poderes, geralmente por meio de uma procuração, para agir em nome de outra. Esse representante legal pode realizar atos ou tomar decisões legais e administrativas conforme autorizado.
+procurador: É a pessoa que recebe poderes, ou seja, representa legalmente geralmente por meio de uma procuração, para agir em nome de outra. Esse representante legal pode realizar atos ou tomar decisões legais e administrativas conforme autorizado.
